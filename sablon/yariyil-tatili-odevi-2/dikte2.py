@@ -1,0 +1,10 @@
+DK=[("Ayının Balı",["Ayı çimene oturdu.","Bir tas bal yedi.","Burnuna bir arı kondu.","Minik kuş ona güldü."]),
+("Ördeklerin Şemsiyesi",["Ördek kırmızı şemsiye açtı.","İki minik ördek altına girdi.","Üçüncü ördek suya daldı.","Yerde su birikti."]),
+("Tilki ile Üzüm",["Tilki üzümleri gördü.","Sandalyenin üstüne çıktı.","Üzümler başına düştü.","Karga onu izledi, güldü."]),
+("Keçinin Otobüsü",["Otobüsü bir keçi sürüyor.","Arkada iki koyun oturuyor.","Koyunlar camdan bakıyor.","Otobüs çok renkli."]),
+("Kedi Aşçı",["Kedi beyaz önlük taktı.","Kazanda çorba kaynıyor.","Kedi çorbayı karıştırıyor.","Masada bir balık duruyor."]),
+("Aslan Dişçide",["Aslan dişçiye gitti.","Kırmızı koltukta titriyor.","Dişçi minicik bir kuş.","Kuş ona bir ayna tuttu."]),
+("İnek Buzda",["İnek buzda kayıyor.","Başında kırmızı bir bere duruyor.","Koyun onun elini tutuyor.","İkisi de çok gülüyor."]),
+("Balina ile Kedi",["Balina denizden çıktı.","Sırtında bir kedi oturuyor.","Balina su sıçratıyor.","Martılar onları izliyor."]),
+("Şen Orkestra",["Eşek gitar çalıyor.","Ayı büyük bir zil çalıyor.","Kedi şarkı söylüyor.","Kuzu onları dinliyor."]),
+("İyi Geceler Ayı",["Ay gökte ışıldıyor.","Ayı yatakta uyuyor.","Kolunda oyuncak bir tilki duruyor.","Camdan bir yıldız bakıyor."])]

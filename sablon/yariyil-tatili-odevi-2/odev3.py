@@ -117,7 +117,7 @@ def yz(t,yy,b,f):
     o=f'x="105" y="{yy}" text-anchor="middle" font-size="{b}" font-weight="800" stroke-linejoin="round"'
     return f'<text {o} fill="#fff" stroke="#fff" stroke-width="6.4">{t}</text><text {o} fill="#12305c" stroke="#12305c" stroke-width="3.6">{t}</text><text {o} fill="{f}">{t}</text>'
 kf='r/kapak.jpg'
-kap=f'<section class="a4 kpk" style="padding:0;background:#18a8e8">'+(f'<img class="tum" src="{J(kf)}">' if os.path.exists(kf) else '<span class="kbek">Kapak resmi gelecek</span>')+f'<svg viewBox="0 0 210 297">{yz("Yarıyıl Tatili",29,24.5,"#ffd21f")}{yz("Ödevim",63.5,27,"#ff4b2e")}</svg><div class="e">'+''.join(f'<b style="background:{r}">{t}</b>' for t,r in[('1. Sınıf','#6a35b0'),('10 Gün','#d9381e'),("Ş Sesine Kadar",'#1c7a3c'),('30 Sayfa','#b85400')])+f'</div><div class="im2"><span>{IMZ}</span></div></section>'
+kap=f'<section class="a4 kpk" style="padding:0;background:#18a8e8">'+(f'<img class="tum" src="{J(kf)}">' if os.path.exists(kf) else '<span class="kbek">Kapak resmi gelecek</span>')+f'<svg viewBox="0 0 210 297">{yz("Yarıyıl Tatili",29,24.5,"#ffd21f")}{yz("Ödevim",63.5,27,"#ff4b2e")}</svg><div class="e">'+''.join(f'<b style="background:{r}">{t}</b>' for t,r in[('1. Sınıf','#6a35b0'),('10 Gün','#d9381e'),("Ş Sesine Kadar",'#1c7a3c'),('30 Sayfa','#b85400')])+f'</div>'+(f'<img class="hsn" src="data:image/png;base64,{base64.b64encode(open("r/hasan.png","rb").read()).decode()}">' if os.path.exists("r/hasan.png") else "")+f'<div class="im2"><span>{IMZ}</span></div></section>'
 st+='''
 .p{padding:4.5mm 7mm 4mm}.sat{flex:1;height:14.6mm;display:block;width:100%}footer{font-size:13px}.y{font-size:20.5px;padding:1mm 5mm}
 .rs{display:flex;align-items:center;justify-content:center;background:#fff;color:var(--c);border:1mm solid var(--c);border-radius:5mm;font-size:18px;flex:none;object-fit:cover}
@@ -150,6 +150,7 @@ def dikte2(i):
 MS={0:(0,m1),1:(2,m3),3:(3,m4),4:(4,m5),6:(6,m7),7:(5,m6),9:(7,m8)}
 def mat2(i):
     k,ic=MS[i]; return sf(G[i],ust(G[i],MB[k])+ic,0,'mat')
+st+=".hsn{position:absolute;right:5mm;bottom:0;height:76mm;filter:drop-shadow(0 1mm 1.5mm #0006)}.im2{right:auto;left:9mm;text-align:left}"
 st+=".dk2{display:flex;flex-direction:column;gap:3.5mm}.dim{width:196mm;height:98mm;border-radius:6mm;border:1mm solid #fff;display:flex;align-items:center;justify-content:center;object-fit:cover;flex:none;background:#fff;color:var(--c);font-size:22px}.dk2 .p{flex:1;height:auto;min-height:0;padding:3mm 7mm 3mm}.di{font-size:21px;text-align:center;background:var(--k);border-radius:4mm;padding:1mm 0}.dk2 .dk{gap:2.6mm}.dk2 h1{font-size:33px}"
 S=[kap,buyuk]
 for i in range(10):

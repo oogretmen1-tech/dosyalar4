@@ -12,3 +12,5 @@ BEKLEYEN: 5 dikte görseli (prompt/dikte-1..5.txt; her birinde üst-alt iki sahn
 RESİMLER TAMAM (2 Ocak 2027): dikte resimleri ve kapakta Hasan'ın karikatürü (gorseller/hasan-ogretmen). Son onay bekleniyor; sonra Word, gönderi kareleri, 16 Ocak akşamı site, 17 Ocak 16.00 paylaşım.
 
 KAPAK ONAYLANDI (2 Ocak 2027): Karikatürün büyük hâli sağ altta eğreti durdu, Hasan beğenmedi. Seçtiği: imzanın başında 30 mm yuvarlak içinde yüzü (odev3.py, .yv). İç sayfaların onayı bekleniyor.
+
+SON SAYFA (2 Ocak 2027, Hasan fikri): karikatürü ve çocuğa mesajı belgeye kondu (.om). Onayı bekleniyor.

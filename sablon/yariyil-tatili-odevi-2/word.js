@@ -1,0 +1,3 @@
+const d=require('docx'),fs=require('fs');const f=fs.readdirSync('w').sort();
+const W=794,H=1123;const sections=f.map(x=>({properties:{page:{size:{width:11906,height:16838},margin:{top:0,bottom:0,left:0,right:0,header:0,footer:0}}},children:[new d.Paragraph({spacing:{before:0,after:0},children:[new d.ImageRun({type:'jpg',data:fs.readFileSync('w/'+x),transformation:{width:W,height:H},altText:{name:x,title:x,description:'Yarıyıl tatili ödevi sayfası'},floating:{horizontalPosition:{relative:'page',offset:0},verticalPosition:{relative:'page',offset:0},behindDocument:true,wrap:{type:d.TextWrappingType.NONE}}})]})]}));
+d.Packer.toBuffer(new d.Document({title:'Yarıyıl Tatili Ödevim',creator:'Hasan Tutuş',sections})).then(b=>fs.writeFileSync('Yariyil-Tatili-Odevim-S.docx',b));
